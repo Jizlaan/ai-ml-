@@ -1,0 +1,51 @@
+id,product_name,category,price,stock_quantity,description
+1,Wireless Mechanical Keyboard,Electronics,89.99,45,Compact 75% mechanical keyboard with tactile switches and Bluetooth 5.1 connectivity.
+2,Ergonomic Mesh Office Chair,Furniture,249.5,18,Adjustable lumbar support chair with breathable mesh back and 4D armrests.
+3,Stainless Steel Insulated Bottle,Home & Kitchen,24.0,120,Double-wall vacuum insulated 32oz water bottle that keeps drinks cold for 24 hours.
+4,Noise-Canceling Over-Ear Headphones,Electronics,179.0,32,Active noise-canceling wireless headphones with 35-hour battery life and USB-C fast charging.
+5,Ceramic Pour-Over Coffee Dripper,Home & Kitchen,19.95,75,Ribbed ceramic cone dripper designed for optimal extraction of 1 to 4 cups of coffee.
+6,USB-C Multiport Hub,Accessories,39.99,60,"7-in-1 adapter featuring 4K HDMI output, 100W Power Delivery, SD card reader, and USB 3.0 ports."
+7,Bamboo Desk Organizer,Office Supplies,29.5,50,"Eco-friendly desktop storage tray with compartments for pens, notebooks, and cables."
+8,LED Desk Lamp with Wireless Charger,Electronics,44.0,27,Dimmable eye-care desk lamp with adjustable color temperature and built-in Qi charging pad.
+9,27-Inch 4K IPS Monitor,Electronics,329.0,14,Ultra-thin bezel 4K UHD monitor with 99% sRGB color accuracy and height-adjustable stand.
+10,Vertical Ergonomic Wireless Mouse,Accessories,34.99,68,Contoured wireless mouse engineered to reduce wrist strain with adjustable DPI settings.
+11,Standing Desk Converter,Furniture,159.0,22,Height-adjustable sit-stand desktop riser with spacious keyboard tray and gas-spring lift.
+12,Cast Iron Dutch Oven 6-Quart,Home & Kitchen,79.95,35,"Enameled cast iron pot ideal for slow-cooking, braising, baking bread, and stovetop searing."
+13,Smart Wi-Fi Plug 4-Pack,Smart Home,27.99,95,Voice-controlled smart outlets compatible with Alexa and Google Assistant with energy monitoring.
+14,Laptop Cooling Pad with Dual Fans,Accessories,25.5,54,Slim ventilated laptop stand with quiet dual LED fans and adjustable height angles.
+15,Memory Foam Seat Cushion,Office Supplies,36.0,41,Orthopedic coccyx support cushion with removable breathable mesh cover for office chairs.
+16,Electric Burr Coffee Grinder,Home & Kitchen,64.99,29,Conical burr grinder offering 18 precise grind settings from fine espresso to coarse French press.
+17,1080p Full HD Webcam with Privacy Cover,Electronics,49.99,48,Wide-angle streaming webcam with dual noise-reducing microphones and automatic low-light correction.
+18,Modular Cable Management Tray,Office Supplies,22.99,83,"Under-desk steel wire organizer rack for hiding power strips, adapters, and tangled cords."
+19,Portable NVMe External SSD 1TB,Electronics,109.0,39,Pocket-sized shock-resistant solid-state drive with read speeds up to 1050 MB/s via USB 3.2.
+20,Yoga Mat with Alignment Lines,Fitness,32.0,62,Non-slip 6mm high-density TPE exercise mat with body alignment markers and carrying strap.
+21,Adjustable Dumbbell Set 50 lbs,Fitness,189.0,15,Space-saving dial-adjustable dumbbell pair ranging from 5 to 50 lbs in 5-lb increments.
+22,HEPA Air Purifier for Bedrooms,Home & Kitchen,119.99,24,True HEPA H13 filtration system capturing 99.97% of airborne particles with ultra-quiet sleep mode.
+23,Hardcover Dotted Bullet Journal,Office Supplies,14.95,110,"A5 lay-flat notebook with 120gsm fountain-pen-friendly paper, ribbon bookmarks, and back pocket."
+24,Braided Nylon USB-C Cable 3-Pack,Accessories,16.99,140,"Fast-charging 60W USB-C to USB-C cables in 3ft, 6ft, and 10ft lengths."
+25,Smart LED Light Strip 16.4ft,Smart Home,24.99,77,App-controlled RGBIC ambient lighting strip with music sync mode and adhesive backing.
+26,Electric Gooseneck Kettle,Home & Kitchen,59.0,31,Stainless steel variable-temperature kettle with precision pour spout and 60-minute keep-warm function.
+27,Aluminum Laptop Stand,Accessories,31.5,58,Sturdy anodized aluminum riser that elevates laptops to eye level for improved posture.
+28,Bluetooth Portable Waterproof Speaker,Electronics,54.99,44,IPX7 waterproof outdoor speaker delivering 360-degree stereo sound and 16-hour playtime.
+29,Acoustic Foam Wall Panels 12-Pack,Office Supplies,28.0,49,High-density sound-absorbing studio tiles for reducing echo in home offices and recording spaces.
+30,Resistance Bands Set of 5,Fitness,18.5,90,Color-coded natural latex exercise loops ranging from extra-light to extra-heavy resistance.
+31,Smart Video Doorbell Wired,Smart Home,99.0,26,"2K HD doorbell camera with two-way audio, motion detection zones, and night vision."
+32,Glass Food Storage Containers 10-Piece,Home & Kitchen,34.99,52,"Borosilicate glass meal-prep containers with airtight locking lids safe for oven, microwave, and freezer."
+33,Mechanical Wrist Rest Pad,Accessories,19.99,71,Cooling gel-infused memory foam wrist support designed for full-size and TKL keyboards.
+34,Rolling File Cabinet 3-Drawer,Furniture,134.0,19,Lockable steel under-desk filing cabinet with smooth caster wheels and hanging file rails.
+35,Digital Kitchen Scale,Home & Kitchen,15.99,88,"High-precision stainless steel food scale measuring in grams, ounces, pounds, and milliliters."
+36,Surge Protector Power Strip 12-Outlet,Electronics,29.99,64,"Heavy-duty surge protector with 4 USB charging ports, flat plug, and 6-foot braided cord."
+37,Foam Roller for Muscle Recovery,Fitness,21.99,57,Medium-density textured EVA foam roller for deep-tissue massage and post-workout recovery.
+38,Smart Thermostat with Room Sensor,Smart Home,169.0,21,Energy-saving programmable Wi-Fi thermostat that automatically adjusts based on occupancy.
+39,Monitor Light Bar E-Reading Lamp,Electronics,42.5,36,Asymmetric optical desk light that clips onto monitors to illuminate the workspace without screen glare.
+40,Canvas Tech Pouch Organizer,Accessories,23.0,67,Water-resistant travel accessory bag with elastic loops and mesh pockets for chargers and dongles.
+41,Bookshelf Ladder 5-Tier,Furniture,114.99,16,"Industrial wood and metal leaning bookcase with open shelving for books, plants, and decor."
+42,French Press Coffee Maker 34oz,Home & Kitchen,29.95,47,Heat-resistant borosilicate glass coffee press with 4-level stainless steel filtration system.
+43,Smart Indoor Security Camera,Smart Home,35.99,63,"Pan-and-tilt 1080p Wi-Fi camera with motion tracking, two-way talk, and local microSD storage."
+44,Desk Mat Felt Wool Blend 36x16,Office Supplies,26.5,53,Large anti-slip desk pad providing a smooth writing surface and clean minimalist aesthetic.
+45,Jump Rope with Weighted Handles,Fitness,17.99,81,Tangle-free ball-bearing speed rope with removable metal weights for cardio endurance training.
+46,GaN Fast Charger 100W 4-Port,Electronics,49.95,42,Compact Gallium Nitride wall charger with 3 USB-C and 1 USB-A port for laptops and phones.
+47,Velvet Accent Task Chair,Furniture,145.0,13,Swivel home office chair upholstered in soft velvet with gold-finished base and height adjustment.
+48,Silicone Baking Mats Set of 3,Home & Kitchen,16.5,94,Non-stick food-grade silicone sheet pan liners reusable up to 480 degrees Fahrenheit.
+49,Magnetic Whiteboard 36x24 Inches,Office Supplies,45.0,28,Aluminum-framed dry-erase wall board with detachable marker tray and mounting hardware.
+50,Smart Humidifier Cool Mist 4L,Smart Home,52.99,34,"Ultrasonic top-fill humidifier with built-in humidistat, essential oil tray, and app scheduling."
