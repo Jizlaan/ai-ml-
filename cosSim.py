@@ -12,3 +12,4 @@ count_vectorizer = CountVectorizer()
 sparse_doc_matrix = count_vectorizer.fit_transform(documents)
 
 print(cosine_similarity(sparse_doc_matrix))
+
